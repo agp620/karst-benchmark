@@ -28,6 +28,19 @@ class ReplayComparisonTests(unittest.TestCase):
             with self.subTest(column=column), self.assertRaises(AssertionError):
                 compare_table("probes", baseline, replay.assign(**{column: bad_value}), portable=True)
 
+    def test_portable_search_workload(self):
+        baseline = pd.DataFrame([dict(evaluated=2, edges=4, pruned=1, connected=True,
+                                      path_sha256="a", path_cost=3., network_length=2., weak_length=1.,
+                                      reference_cost=3., relative_error=0.)])
+        replay = baseline.assign(evaluated=3)
+        compare_table("graphs", baseline, replay, portable=True)
+        with self.assertRaises(AssertionError):
+            compare_table("graphs", baseline, replay, portable=False)
+        for change in ({"evaluated": 0}, {"evaluated": 5}, {"evaluated": 2.5},
+                       {"pruned": 0}, {"connected": False}, {"path_sha256": "b"}):
+            with self.subTest(change=change), self.assertRaises(AssertionError):
+                compare_table("graphs", baseline, baseline.assign(**change), portable=True)
+
     def test_portable_paths_preserve_node_sequences(self):
         path = {"case": "case", "grid": "grid", "rule": "R4", "selected": [[0, 0, 0]],
                 "reference": [[0, 0, 0]], "continuous": [[0.0, 0.0, 0.0]]}

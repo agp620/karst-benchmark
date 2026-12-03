@@ -103,6 +103,7 @@ def run(out=OUT):
                 with measure() as resources:
                     audit = {}
                     route,value,used = shortest_path(grid,lower,on_demand,source,target,screen=True,audit=audit)
+                assert len(used) == len(np.unique(used)) and ((used >= 0) & (used < len(weights))).all()
                 assert (route is not None)==(rpath is not None)
                 # Unscreened comparison on the identical price array isolates the pruning change.
                 plain,plain_value,_ = shortest_path(grid,lower,lambda ids:weights[ids],source,target)
@@ -110,6 +111,7 @@ def run(out=OUT):
                 rel = length = actual_weak = signature = None
                 if route is not None:
                     ids = grid.edge_ids(route)
+                    assert np.isin(ids, used).all(), "The final route includes an unevaluated edge"
                     assert route[0]==source and route[-1]==target
                     rel = abs(value-optimal)/optimal
                     assert rel<=limits["minimum_cost_rtol"]

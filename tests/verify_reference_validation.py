@@ -13,7 +13,7 @@ from geology.synthetic_models import CONFIG
 
 
 # Absolute tolerances use the column's own units. Only the cost columns also
-# scale with the reference value. All unlisted columns are compared exactly.
+# scale with the reference value. Search workload is checked separately below.
 LENGTH = (1e-9, 0.0)
 COST = (1e-9, 1e-12)
 PORTABLE_TOLERANCES = {
@@ -28,8 +28,16 @@ PORTABLE_TOLERANCES = {
 def compare_table(name, baseline, replay, portable):
     pd.testing.assert_index_equal(baseline.columns, replay.columns, exact=True)
     tolerances = PORTABLE_TOLERANCES[name] if portable else {}
-    pd.testing.assert_frame_equal(baseline.drop(columns=list(tolerances)),
-                                  replay.drop(columns=list(tolerances)), check_exact=True)
+    excluded = list(tolerances)
+    if portable and name == "graphs":
+        # Provisional shortest paths may visit different edges before convergence.
+        for records in (baseline, replay):
+            counts = records["evaluated"]
+            assert pd.api.types.is_integer_dtype(counts) and counts.between(1, records["edges"]).all(), \
+                "Invalid evaluated-edge count"
+        excluded.append("evaluated")
+    pd.testing.assert_frame_equal(baseline.drop(columns=excluded),
+                                  replay.drop(columns=excluded), check_exact=True)
     for column, (atol, rtol) in tolerances.items():
         np.testing.assert_allclose(replay[column], baseline[column], atol=atol, rtol=rtol,
                                    equal_nan=True, err_msg=f"{name}.{column}")
@@ -61,6 +69,8 @@ def verify(portable=False):
             baseline, replay = [pd.read_csv(folder / (name + ".csv")).drop(
                 columns=["runtime", "peak_memory"], errors="ignore") for folder in (OUT, Path(temp))]
             compare_table(name, baseline, replay, portable)
+            if portable and name == "graphs":
+                work_delta = replay["evaluated"] - baseline["evaluated"]
             frames[name] = replay
         compare_paths(OUT / "paths.json", Path(temp) / "paths.json", portable)
     graphs, probes = frames["graphs"], frames["probes"]
@@ -76,7 +86,7 @@ def verify(portable=False):
     assert graphs.pruned.gt(0).any()
     assert continuous.excess_pct.min()>=-1e-9
     report=dict(status="passed", mode="portable" if portable else "strict",
-                replay=("discrete records and graph paths identical; numerical columns and continuous paths within tolerance"
+                replay=("selected and reference graph paths identical; numerical fields within tolerance; search workload reported separately"
                         if portable else "all scientific fields and path sequences identical"),
                 directed_probes=len(probes),edge_occurrences=int(edges.edges.sum()),graph_searches=len(graphs),
                 connected=int(graphs.connected.sum()),disconnected=int((~graphs.connected).sum()),
@@ -86,6 +96,12 @@ def verify(portable=False):
                 sealed_connected=len(seal),sealed_max_weak_length_m=seal.weak_length.max(),
                 searches_pruning_edges=int(graphs.pruned.gt(0).sum()),continuous_comparisons=len(continuous),
                 config_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (CONFIG,DESIGN)})
+    if portable:
+        report["evaluated_edge_counts"] = {
+            "searches_with_different_counts": int(work_delta.ne(0).sum()),
+            "max_absolute_difference": int(work_delta.abs().max()),
+            "total_difference_replay_minus_archive": int(work_delta.sum()),
+        }
     return report
 
 
