@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "paired_designs": 108,
+  "core_four_cell_configurations": 432,
+  "networks": 1728,
+  "inlet_path_rows": 3456,
+  "archived_unique_networks": 191,
+  "exact_replay_tables": 9,
+  "identical_archive": true,
+  "fixed_terminal_records": 108,
+  "decomposition_rows": 6480,
+  "complete_decompositions": 5100,
+  "max_reference_path_cost_reaudit_abs_error": 9.094947017729282e-13,
+  "config_sha256": {
+    "synthetic_geology.json": "bbdb4b12d2477c209ccbb2b853fb01bc569c3d99c424c65222299514dac9db17",
+    "geological_bias.json": "64c3273098b94bab4a4990e6451a55c1b7303f4a8ad67cfa80b29a8320179e0d",
+    "uncertainty_propagation.json": "638675af34b0a7d139938bc50a72893698d078859184b3bb6dd004fa2ac982af"
+  }
+}

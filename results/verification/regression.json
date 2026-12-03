@@ -1,0 +1,32 @@
+{
+  "slab_records": 468,
+  "cases_per_rule": 117,
+  "folded_edge_controls": 4,
+  "unpriced_paths": {
+    "R0": 40,
+    "R4": 0
+  },
+  "max_abs_weak_length_error_m": {
+    "R0": 175.75854543851187,
+    "R4": 0.012695312500021316
+  },
+  "seeded_quartet_replay": "identical paths and scientific columns",
+  "multi_inlet_networks": 240,
+  "identical_inlet_paths": 600,
+  "fixture_sha256": {
+    "sampling.csv": "685fa6509ef6bd40a2eac591a0fff9e7de6494191eeed919c3db82dcf9d49fe4",
+    "synthetic_networks.csv": "88a69dc1f19cd1fcb606a3452ca379100b19455dc9c42a33be2b54882d50778b",
+    "synthetic_paths.json.gz": "6934c4139c4861cea2cae884a466f8467a25289cdb07e5fed685bc76b743c884",
+    "synthetic_routes.csv": "6512ab7941ea7bfc39c33c0d3e9acefb5340e639130416aa576a0079705a8a35"
+  },
+  "versions": {
+    "numpy": "2.2.5",
+    "scipy": "1.15.2",
+    "pandas": "2.2.3",
+    "psutil": "5.9.0",
+    "scikit-image": "0.25.2"
+  },
+  "python": "3.13.2",
+  "clean_run_inputs": "Python modules and three JSON configurations",
+  "status": "passed"
+}

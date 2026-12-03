@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "designs": 292,
+  "records": 7300,
+  "sealed_graph_rates": {
+    "R0d": {
+      "attempts": 292,
+      "negatives": 239,
+      "positives": 53,
+      "false_connected": 92,
+      "missed_connected": 0,
+      "fp_rate": 0.38493723849372385,
+      "fn_rate": 0.0
+    },
+    "R3": {
+      "attempts": 292,
+      "negatives": 239,
+      "positives": 53,
+      "false_connected": 34,
+      "missed_connected": 0,
+      "fp_rate": 0.14225941422594143,
+      "fn_rate": 0.0
+    },
+    "R4": {
+      "attempts": 292,
+      "negatives": 239,
+      "positives": 53,
+      "false_connected": 28,
+      "missed_connected": 0,
+      "fp_rate": 0.11715481171548117,
+      "fn_rate": 0.0
+    },
+    "R5": {
+      "attempts": 292,
+      "negatives": 239,
+      "positives": 53,
+      "false_connected": 0,
+      "missed_connected": 5,
+      "fp_rate": 0.0,
+      "fn_rate": 0.09433962264150944
+    },
+    "Rref": {
+      "attempts": 292,
+      "negatives": 239,
+      "positives": 53,
+      "false_connected": 0,
+      "missed_connected": 0,
+      "fp_rate": 0.0,
+      "fn_rate": 0.0
+    }
+  },
+  "continuous_open": 136,
+  "continuous_open_but_graph_closed": 83,
+  "max_integrated_edge_error_m": 1.7550405573274477e-12,
+  "conditional_phase_trials": 45056,
+  "sensitivity_designs": 102,
+  "central_gate_verified": 292,
+  "replay": "all scientific columns, counts and path hashes match",
+  "config_sha256": {
+    "connectivity.json": "84710c897bd793345afff9ae409db51357a4275620c8b692e04a8fdc28e39e86",
+    "synthetic_geology.json": "bbdb4b12d2477c209ccbb2b853fb01bc569c3d99c424c65222299514dac9db17"
+  }
+}

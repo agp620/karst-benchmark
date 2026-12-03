@@ -1,0 +1,5 @@
+# Preserve the exact bytes covered by the scientific replay records and SHA256SUMS.
+* -text
+*.npz binary
+*.gz binary
+*.pdf binary

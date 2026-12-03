@@ -1,0 +1,148 @@
+{
+  "bounds_m": [
+    [
+      -600,
+      600
+    ],
+    [
+      -200,
+      200
+    ],
+    [
+      -150,
+      250
+    ]
+  ],
+  "horizontal_step_m": [
+    200,
+    100,
+    50
+  ],
+  "vertical_to_horizontal": 0.25,
+  "phases_m": [
+    0,
+    6.25,
+    11
+  ],
+  "fault_x_m": 13,
+  "window_center_m": [
+    0,
+    130
+  ],
+  "inlet_m": [
+    400,
+    0,
+    -100
+  ],
+  "outlet_m": [
+    -400,
+    0,
+    100
+  ],
+  "endpoint_id": "diagonal_pair",
+  "carbonate_cost": 1,
+  "weak_cost": 6,
+  "subintervals": 4,
+  "min_overlap_m": 2,
+  "field_seed": 0,
+  "noise_amplitude": 0,
+  "rules": [
+    "R0",
+    "R4",
+    "R0_seal",
+    "R5_seal"
+  ],
+  "models": [
+    {
+      "id": "homogeneous",
+      "thickness_z_m": 0,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "slab5",
+      "thickness_z_m": 5,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "slab10",
+      "thickness_z_m": 10,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "slab25",
+      "thickness_z_m": 25,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "slab75",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "slab125",
+      "thickness_z_m": 125,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "dipping",
+      "thickness_z_m": 10,
+      "slope": 0.16,
+      "throw_m": 0,
+      "radius_m": 0
+    },
+    {
+      "id": "window100",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 100
+    },
+    {
+      "id": "window250",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 250
+    },
+    {
+      "id": "window450",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 0,
+      "radius_m": 450
+    },
+    {
+      "id": "fault25",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 25,
+      "radius_m": 0
+    },
+    {
+      "id": "fault75",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 75,
+      "radius_m": 0
+    },
+    {
+      "id": "fault150",
+      "thickness_z_m": 75,
+      "slope": 0,
+      "throw_m": 150,
+      "radius_m": 0
+    }
+  ]
+}

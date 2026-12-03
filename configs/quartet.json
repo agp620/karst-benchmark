@@ -1,0 +1,51 @@
+{
+  "bounds_m": [
+    [
+      -300,
+      300
+    ],
+    [
+      -100,
+      100
+    ],
+    [
+      -100,
+      100
+    ]
+  ],
+  "horizontal_step_m": 50,
+  "vertical_to_horizontal": 0.25,
+  "model": {
+    "id": "example_dipping",
+    "thickness_z_m": 10,
+    "slope": 0.16,
+    "throw_m": 0,
+    "radius_m": 0
+  },
+  "fault_x_m": 0,
+  "window_center_m": [
+    0,
+    0
+  ],
+  "baseline_phase_m": 0,
+  "perturbed_phase_m": 25,
+  "inlet_m": [
+    200,
+    0,
+    -37.5
+  ],
+  "outlet_m": [
+    -200,
+    0,
+    50
+  ],
+  "endpoint_id": "local_pair",
+  "field_seed": 2468,
+  "noise_amplitude": 0.2,
+  "wavelength_m": 180,
+  "carbonate_cost": 1,
+  "weak_cost": 6,
+  "subintervals": 4,
+  "min_overlap_m": 2,
+  "routing_rule": "R4"
+}

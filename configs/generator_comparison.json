@@ -1,0 +1,59 @@
+{
+  "controls": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "holdout": "S5",
+  "bounds_m": [
+    [
+      650,
+      2350
+    ],
+    [
+      650,
+      1350
+    ],
+    [
+      100,
+      550
+    ]
+  ],
+  "step_m": [
+    50,
+    50,
+    50
+  ],
+  "terminal_east_scale": 2,
+  "field_seeds": [
+    20261202,
+    20261203,
+    20261204
+  ],
+  "shift_m": 50,
+  "bias": {
+    "S1": "omit_bed",
+    "S2": "omit_bed",
+    "S3": "omit_window",
+    "S4": "underthrow_25m",
+    "S5": "omit_lower_bed"
+  },
+  "near_optimal": [
+    0.01,
+    0.03,
+    0.05
+  ],
+  "probe_radius_m": 5,
+  "root_bisections": 41,
+  "reference_fraction_tol": 1e-10,
+  "pykasso_algorithm": "Isotropic3",
+  "native_resample_m": 5,
+  "endpoint_tolerance_cells": 0.5,
+  "efficiency_groups": [
+    "E1",
+    "E3",
+    "E5"
+  ],
+  "efficiency_repeats": 3
+}

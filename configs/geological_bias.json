@@ -1,0 +1,73 @@
+{
+  "propagation_design": "uncertainty_propagation.json",
+  "cost_level": "L1",
+  "reference_quadrature_order": 8,
+  "neighbors": 26,
+  "r5_support_m": 5,
+  "subintervals": 4,
+  "competition_relative_band": 0.05,
+  "comparison_atol": 1e-9,
+  "spatial_atol_m": 1e-7,
+  "regimes": [
+    "finite",
+    "sealed"
+  ],
+  "rules": [
+    "Rref",
+    "R0d",
+    "R4",
+    "R5"
+  ],
+  "cases": [
+    {
+      "bias": "B1",
+      "variant": "omit_horizontal",
+      "truth": "S1",
+      "biased": "S0"
+    },
+    {
+      "bias": "B1",
+      "variant": "omit_dipping",
+      "truth": "S2",
+      "biased": "S0"
+    },
+    {
+      "bias": "B2",
+      "variant": "add_window",
+      "truth": "S3_closed",
+      "biased": "S3"
+    },
+    {
+      "bias": "B2",
+      "variant": "omit_window",
+      "truth": "S3",
+      "biased": "S3_closed"
+    },
+    {
+      "bias": "B3",
+      "variant": "underthrow",
+      "truth": "S4",
+      "biased": "S4_under"
+    },
+    {
+      "bias": "B3",
+      "variant": "overthrow",
+      "truth": "S4",
+      "biased": "S4_over"
+    }
+  ],
+  "derived": {
+    "S3_closed": {
+      "base": "S3",
+      "windows": []
+    },
+    "S4_under": {
+      "base": "S4",
+      "throw_m": 25
+    },
+    "S4_over": {
+      "base": "S4",
+      "throw_m": 125
+    }
+  }
+}

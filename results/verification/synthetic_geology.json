@@ -1,0 +1,155 @@
+{
+  "controls": {
+    "S1": {
+      "analytic": {
+        "normal_thickness_m": 25,
+        "vertical_thickness_m": 25.0
+      },
+      "measured": {
+        "normal_thickness_m": 24.999999999636202,
+        "vertical_thickness_m": 24.999999999636202
+      }
+    },
+    "S2": {
+      "analytic": {
+        "normal_thickness_m": 25,
+        "vertical_thickness_m": 25.881904510252074
+      },
+      "measured": {
+        "normal_thickness_m": 24.999999999636202,
+        "vertical_thickness_m": 25.881904510970344
+      }
+    },
+    "S3": {
+      "analytic": {
+        "normal_thickness_m": 50,
+        "vertical_thickness_m": 50.0,
+        "window_area_m2": 196349.54084936206,
+        "window_diameter_m": 500
+      },
+      "measured": {
+        "normal_thickness_m": 50.0000000003638,
+        "vertical_thickness_m": 50.0000000003638,
+        "window_diameter_m": 500.0000000000023,
+        "window_area_m2": 196364.0
+      }
+    },
+    "S4": {
+      "analytic": {
+        "normal_thickness_m": 50,
+        "vertical_thickness_m": 50.0,
+        "vertical_throw_m": 75,
+        "juxtaposed_vertical_span_m": 25,
+        "juxtaposed_fault_area_m2": 57735.02691896258
+      },
+      "measured": {
+        "normal_thickness_m": 50.0000000003638,
+        "vertical_thickness_m": 50.0000000003638,
+        "vertical_throw_m": 75.00000000000034,
+        "juxtaposed_vertical_span_m": 25.0,
+        "juxtaposed_fault_area_m2": 57735.02691897174
+      }
+    }
+  },
+  "models": {
+    "S0": {
+      "nodes_by_grid": [
+        2288,
+        16275,
+        122549,
+        950697
+      ],
+      "shared_node_comparisons": 141112,
+      "units_present": [
+        0
+      ],
+      "role": "mechanism"
+    },
+    "S1": {
+      "nodes_by_grid": [
+        2288,
+        16275,
+        122549,
+        950697
+      ],
+      "shared_node_comparisons": 141112,
+      "units_present": [
+        0,
+        1,
+        2
+      ],
+      "role": "mechanism"
+    },
+    "S2": {
+      "nodes_by_grid": [
+        2288,
+        16275,
+        122549,
+        950697
+      ],
+      "shared_node_comparisons": 141112,
+      "units_present": [
+        0,
+        1,
+        2
+      ],
+      "role": "mechanism"
+    },
+    "S3": {
+      "nodes_by_grid": [
+        2288,
+        16275,
+        122549,
+        950697
+      ],
+      "shared_node_comparisons": 141112,
+      "units_present": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "role": "mechanism"
+    },
+    "S4": {
+      "nodes_by_grid": [
+        2288,
+        16275,
+        122549,
+        950697
+      ],
+      "shared_node_comparisons": 141112,
+      "units_present": [
+        0,
+        1,
+        2
+      ],
+      "role": "mechanism"
+    },
+    "S5": {
+      "nodes_by_grid": [
+        2288,
+        16275,
+        122549,
+        950697
+      ],
+      "shared_node_comparisons": 141112,
+      "units_present": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "role": "held_out"
+    }
+  },
+  "S5_geometry_sha256": "8888b3ce767dc8e9c900dcb431297033b142f70ef9998559ade68b90dd0d9967",
+  "physical_cost_resampling": [
+    "L0",
+    "L1",
+    "L2"
+  ],
+  "status": "passed"
+}

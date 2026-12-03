@@ -1,0 +1,15 @@
+name: karst-benchmark
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.2
+  - numpy=2.2.5
+  - scipy=1.15.2
+  - pandas=2.2.3
+  - psutil=5.9.0
+  - scikit-image=0.25.2
+  - matplotlib=3.10.0
+  - pip
+  - pip:
+      - gempy==2026.0.3
+      - gempy_engine==2026.0.3.post1

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "mode": "strict",
+  "replay": "all scientific fields and path sequences identical",
+  "directed_probes": 1350,
+  "edge_occurrences": 52256,
+  "graph_searches": 64,
+  "connected": 49,
+  "disconnected": 15,
+  "connectivity_mismatches": 0,
+  "max_weak_length_error_m": 3.524291969370097e-12,
+  "max_grid_edge_cost_error": 2.245315045001917e-12,
+  "max_relative_optimum_error": 5.350417900500406e-16,
+  "sealed_connected": 17,
+  "sealed_max_weak_length_m": 0.0,
+  "searches_pruning_edges": 45,
+  "continuous_comparisons": 8,
+  "config_sha256": {
+    "synthetic_geology.json": "bbdb4b12d2477c209ccbb2b853fb01bc569c3d99c424c65222299514dac9db17",
+    "reference_validation.json": "840f1a310bd3c315192dc2d94bc90d69ebe033ca6a71ba9657f70aedaaa0fe46"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "core_quartets_per_rule_and_profile": 576,
+  "transfer_quartets_per_rule_and_profile": 64,
+  "configuration_rows": 10240,
+  "matched_feedback_comparisons": 2560,
+  "scientific_csv_files_replayed": 11,
+  "all_path_sequences_replayed": true,
+  "unique_path_pairs": {
+    "core": 1235,
+    "transfer": 171
+  },
+  "repriced_configurations": 64,
+  "endpoint_mapping_rows_checked": 768,
+  "symmetric_identity_rows": 23040,
+  "crossgrid_network_comparisons": 1024,
+  "design_sha256": "638675af34b0a7d139938bc50a72893698d078859184b3bb6dd004fa2ac982af",
+  "geology_sha256": "bbdb4b12d2477c209ccbb2b853fb01bc569c3d99c424c65222299514dac9db17"
+}

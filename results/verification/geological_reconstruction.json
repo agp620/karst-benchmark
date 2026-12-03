@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "gempy_fits": 24,
+  "interpretations": 48,
+  "networks": 6912,
+  "paired_network_designs": 576,
+  "unique_paths": 532,
+  "heldout_columns": 864,
+  "heldout_voxels": 24192,
+  "propagation_effect_rows": 13824,
+  "bias_effect_rows": 9216,
+  "path_cost_reaudit_max_abs_error": 6.821210263296962e-13,
+  "max_weak_edge_discrepancy_m": 1.7923440509548527e-11,
+  "config_sha256": {
+    "synthetic_geology.json": "bbdb4b12d2477c209ccbb2b853fb01bc569c3d99c424c65222299514dac9db17",
+    "geological_reconstruction.json": "a69b5e8d2903252c4e7021c64f3583154ce72fb4613b00ce7c68a2336d5613dc",
+    "uncertainty_propagation.json": "638675af34b0a7d139938bc50a72893698d078859184b3bb6dd004fa2ac982af"
+  },
+  "replayed_tables": 8,
+  "identical_path_archive": true
+}

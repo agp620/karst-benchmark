@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/replay/
+/release/
+/manuscript/
+/examples/quartet/config.json
+/results/network_controls/config.json
+/results/regression/config.json
+/figures/figure*.pdf
+/figures/table*.csv
+/figures/figure7_case_values.csv

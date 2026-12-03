@@ -1,0 +1,28 @@
+{
+  "by_field_seed": [
+    {
+      "field_seed": 20261202,
+      "field_larger": 24,
+      "mapping_larger": 32,
+      "tie": 0,
+      "higher_regret": 5,
+      "s5_agreement": 2
+    },
+    {
+      "field_seed": 20261203,
+      "field_larger": 21,
+      "mapping_larger": 31,
+      "tie": 4,
+      "higher_regret": 2,
+      "s5_agreement": 3
+    },
+    {
+      "field_seed": 20261204,
+      "field_larger": 18,
+      "mapping_larger": 36,
+      "tie": 2,
+      "higher_regret": 2,
+      "s5_agreement": 4
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "bounds_m": [
+    [
+      0,
+      3000
+    ],
+    [
+      0,
+      2000
+    ],
+    [
+      0,
+      600
+    ]
+  ],
+  "anchor_m": [
+    1500,
+    1000,
+    300
+  ],
+  "section_y_m": 1000,
+  "grid_steps_m": [
+    [
+      200,
+      200,
+      50
+    ],
+    [
+      100,
+      100,
+      25
+    ],
+    [
+      50,
+      50,
+      12.5
+    ],
+    [
+      25,
+      25,
+      6.25
+    ]
+  ],
+  "models": {
+    "S0": {
+      "label": "Homogeneous carbonate",
+      "dip_deg": 0,
+      "strike_deg": 0,
+      "layers": [],
+      "faults": [],
+      "fold": null
+    },
+    "S1": {
+      "label": "Horizontal bed",
+      "dip_deg": 0,
+      "strike_deg": 0,
+      "layers": [
+        {
+          "offset_m": 0,
+          "thickness_m": 25,
+          "windows": []
+        }
+      ],
+      "faults": [],
+      "fold": null
+    },
+    "S2": {
+      "label": "Dipping bed",
+      "dip_deg": 15,
+      "strike_deg": 30,
+      "layers": [
+        {
+          "offset_m": 0,
+          "thickness_m": 25,
+          "windows": []
+        }
+      ],
+      "faults": [],
+      "fold": null
+    },
+    "S3": {
+      "label": "Windowed bed",
+      "dip_deg": 0,
+      "strike_deg": 0,
+      "layers": [
+        {
+          "offset_m": 0,
+          "thickness_m": 50,
+          "windows": [
+            {
+              "x_m": 1500,
+              "y_m": 1000,
+              "radius_m": 250
+            }
+          ]
+        }
+      ],
+      "faults": [],
+      "fold": null
+    },
+    "S4": {
+      "label": "Fault offset",
+      "dip_deg": 0,
+      "strike_deg": 0,
+      "layers": [
+        {
+          "offset_m": 0,
+          "thickness_m": 50,
+          "windows": []
+        }
+      ],
+      "faults": [
+        {
+          "x_m": 1500,
+          "dip_deg": 60,
+          "throw_m": 75
+        }
+      ],
+      "fold": null
+    },
+    "S5": {
+      "label": "Folded and faulted beds",
+      "dip_deg": 5,
+      "strike_deg": 0,
+      "layers": [
+        {
+          "offset_m": -75,
+          "thickness_m": 25,
+          "windows": [
+            {
+              "x_m": 950,
+              "y_m": 1000,
+              "radius_m": 200
+            }
+          ]
+        },
+        {
+          "offset_m": 65,
+          "thickness_m": 50,
+          "windows": [
+            {
+              "x_m": 2000,
+              "y_m": 1000,
+              "radius_m": 250
+            }
+          ]
+        }
+      ],
+      "faults": [
+        {
+          "x_m": 1200,
+          "dip_deg": 60,
+          "throw_m": 75
+        },
+        {
+          "x_m": 2200,
+          "dip_deg": 75,
+          "throw_m": -50
+        }
+      ],
+      "fold": {
+        "amplitude_m": 52,
+        "wavelength_m": 1550,
+        "azimuth_deg": 75
+      },
+      "role": "held_out"
+    }
+  },
+  "cost": {
+    "carbonate": 1,
+    "weak": 6,
+    "minimum": 0.03,
+    "seed": 20261202,
+    "features": 64,
+    "correlation_length_m": 175,
+    "sigma": 0.18,
+    "fault_preference": 0.25,
+    "fault_decay_m": 100,
+    "elevation_penalty_per_m": 0.002
+  }
+}

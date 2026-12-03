@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the benchmark and identify the Git commit used for your analysis."
+title: "Karst Network Uncertainty Benchmark"
+type: software
+authors:
+  - family-names: An
+    given-names: Guanping
+  - family-names: Huang
+    given-names: Tao
+repository-code: "https://github.com/agp620/karst-benchmark"
+license: MIT
+keywords:
+  - karst
+  - conduit networks
+  - numerical verification
+  - geological uncertainty

@@ -1,0 +1,22 @@
+name: Portable reference replay
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - name: Verify archived files
+        run: sha256sum --check --quiet SHA256SUMS
+      - name: Install the Linux reference-panel environment
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 pandas==2.2.3 psutil==7.0.0
+      - name: Check numerical comparison rules and analytical controls
+        run: python -B -m unittest tests.test_reference_validation
+      - name: Rerun the reference panel and check archived claims
+        run: |
+          python -B -m tests.verify_reference_validation --portable
+          python -B -m tests.verify_claims --claims

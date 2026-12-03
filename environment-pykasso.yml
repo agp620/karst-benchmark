@@ -1,0 +1,16 @@
+name: karst-benchmark-pykasso
+channels:
+  - agd-lbr
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - hfm=0.2.13
+  - pip
+  - pip:
+      - pykasso==1.0.1
+      - agd==0.2.16
+      - numpy==2.3.4
+      - scipy==1.16.3
+      - pandas==2.3.3
+      - networkx==3.5
+      - psutil==7.0.0

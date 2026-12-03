@@ -1,0 +1,22 @@
+# Benchmark index
+
+Run the commands from the repository root. Select a study by its scientific question. The former phase numbers identify the same designs in earlier local snapshots. Each result link points to the archived data used by the analysis and plotting scripts.
+
+| Former phase | Study and design | Experiment command after `python -B -m` | Results and figures |
+|---|---|---|---|
+| 0 | [Regression](../configs/regression.json) and [network controls](../configs/network_controls.json) check known slab cases, sampling and multiple inlets. | `experiments.run regression --out results/regression` and `experiments.network_controls --out results/network_controls` | [Regression records](../results/regression/records.csv) and [network records](../results/network_controls/records.csv) |
+| 1 | [Synthetic geology](../configs/synthetic_geology.json) defines six structures and samples each at four resolutions. | `experiments.synthetic_geology --export-grids results/synthetic_geology` | [Geology grids](../results/synthetic_geology/) and Figure 1 |
+| 2 | [Reference validation](../configs/reference_validation.json) checks edge intersections, reachability and path costs against independent calculations. | `experiments.reference_validation` | [Graph comparisons](../results/reference_validation/graphs.csv), Figure 2 and Table 1 |
+| 3 | [Connectivity](../configs/connectivity.json) tests when a grid misses an opening or admits a crossing through a sealed bed. | `experiments.connectivity` | [Geometric representation errors](../results/connectivity/grid_representation_errors.csv), [sealed-graph comparisons](../results/mechanisms/sealed_graphs.csv) and Figures 3–4 |
+| 4 | [Uncertainty propagation](../configs/uncertainty_propagation.json) exchanges the geological cost field and the underground terminal assignments in matched quartets. | `experiments.uncertainty_propagation` | [Matched contrasts](../results/uncertainty_propagation/quartets.csv), [profile feedback](../results/mechanisms/paired_feedback.csv) and Figures 5–6 |
+| 5 | [Geological bias](../configs/geological_bias.json) fixes terminals and scores competing routes in both the reference and biased geology. | `experiments.geological_bias` | [Route rankings](../results/mechanisms/path_rankings.csv), Figure 7 and Table 2 (designs for studies 3–5) |
+| 6 | [Geological reconstruction](../configs/geological_reconstruction.json) fits interfaces to synthetic observations and routes networks through the reconstructions. | `experiments.geological_reconstruction`, then `experiments.reconstructed_networks` | [Observations](../results/geological_reconstruction/observations.csv), [model response](../results/geological_reconstruction/model_response.csv) and Figure 8 |
+| 7 | [Generator comparison](../configs/generator_comparison.json) compares common-grid routing and native pyKasso on matched inputs and measures their computational cost. | `experiments.comparison_design`, `experiments.pykasso_runner`, `experiments.generator_comparison` and `experiments.routing_efficiency` | [Generator agreement](../results/generator_comparison/generator_agreement.csv), [timings](../results/generator_comparison/routing_performance.csv), Figure 9 and Table 3 |
+
+For native pyKasso, the interpreter, input directory and command order are specified in the [reproduction instructions](../REPRODUCE.md). The four-configuration [tutorial](TUTORIAL.md) is a short first run. The [data dictionary](DATA_DICTIONARY.md) explains matching keys, units and historical field names.
+
+## Finding a module
+
+From connectivity through generator comparison, `analysis/<study>.py` summarizes the study and `figures/<study>.py` plots its archived results. For example, after running the connectivity experiment, run `python -B -m analysis.connectivity`, then `python -B -m figures.connectivity`. The `test_` modules contain unit tests. The `verify_` modules independently rerun or check a numerical design. Full study reports are in [results/verification](../results/verification/).
+
+For reusable calculations, the [geology modules](../geology/) define synthetic structures, perturbations and reconstructions. The [cost-field modules](../costfields/) implement production edge costs. The [reference modules](../reference/) provide independent geometry controls, planar paths, horizon-graph calculations and folded-bed intersections. The [spatial metrics](../metrics/spatial_distances.py) compare candidate networks on a common physical measurement grid.

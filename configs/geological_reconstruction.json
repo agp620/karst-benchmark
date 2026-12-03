@@ -1,0 +1,65 @@
+{
+  "models": [
+    "S2",
+    "S3"
+  ],
+  "counts": [
+    4,
+    8,
+    16
+  ],
+  "layouts": [
+    "balanced",
+    "west"
+  ],
+  "observation_seeds": [
+    601,
+    602
+  ],
+  "field_seeds": [
+    20261202,
+    20261203
+  ],
+  "contact_sd_m": 4,
+  "collar_sd_m": 2,
+  "attitude_sd_deg": 3,
+  "west_fraction": 0.55,
+  "log_z_m": [
+    50,
+    550
+  ],
+  "section_y_m": 760,
+  "section_x_m": [
+    1180,
+    1650,
+    1820
+  ],
+  "outcrop_x_m": [
+    1000,
+    2000
+  ],
+  "face_y0_m": 700,
+  "face_z0_m": 135,
+  "face_slope": 0.55,
+  "vertical_probe_m": [
+    0,
+    600,
+    5
+  ],
+  "validation_cell_m": [
+    25,
+    25,
+    12.5
+  ],
+  "gempy_extent_m": [
+    950,
+    2050,
+    650,
+    1350,
+    0,
+    600
+  ],
+  "gempy_version": "2026.0.3",
+  "engine_version": "2026.0.3.post1",
+  "comparison_atol": 1e-9
+}

@@ -1,0 +1,228 @@
+{
+  "bounds_m": [
+    [
+      1200,
+      1800
+    ],
+    [
+      900,
+      1100
+    ],
+    [
+      200,
+      400
+    ]
+  ],
+  "window_center_m": [
+    1425,
+    975
+  ],
+  "fault_at_x_m": 1500,
+  "fault_dip_deg": 90,
+  "steps_m": [
+    [
+      100,
+      100,
+      50
+    ],
+    [
+      50,
+      50,
+      25
+    ]
+  ],
+  "phases": [
+    0,
+    0.25,
+    0.5
+  ],
+  "neighbors": [
+    6,
+    26
+  ],
+  "critical": {
+    "cases": [
+      "H25",
+      "D45_45",
+      "W4",
+      "F50",
+      "J75_4"
+    ],
+    "step_m": [
+      100,
+      100,
+      25
+    ],
+    "phases": [
+      0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875
+    ],
+    "neighbors": [
+      18
+    ]
+  },
+  "matched_neighbors": {
+    "cases": [
+      "H25",
+      "W4",
+      "F50",
+      "J75_4"
+    ],
+    "neighbors": [
+      18
+    ]
+  },
+  "contrasts": [
+    2,
+    6,
+    20,
+    100,
+    "sealed"
+  ],
+  "subintervals": 4,
+  "midpoints": 8,
+  "support_m": 5,
+  "support_sensitivity_m": [
+    0,
+    2,
+    5,
+    10
+  ],
+  "sensitivity_cases": [
+    "W4",
+    "W25",
+    "F50",
+    "F55",
+    "J75_4"
+  ],
+  "p90_step_m": 5,
+  "timing_repeats": 3,
+  "analytic_phases": 4096,
+  "analytic_pi_e": [0.25, 0.5, 0.75, 1, 1.25, 1.5, 2, 3, 4, 6, 8],
+  "cases": [
+    {
+      "name": "H5",
+      "model": "S1",
+      "h": 5
+    },
+    {
+      "name": "H25",
+      "model": "S1",
+      "h": 25
+    },
+    {
+      "name": "H50",
+      "model": "S1",
+      "h": 50
+    },
+    {
+      "name": "H75",
+      "model": "S1",
+      "h": 75
+    },
+    {
+      "name": "D15_0",
+      "model": "S2",
+      "h": 25,
+      "dip": 15,
+      "strike": 0
+    },
+    {
+      "name": "D15_45",
+      "model": "S2",
+      "h": 25,
+      "dip": 15,
+      "strike": 45
+    },
+    {
+      "name": "D45_0",
+      "model": "S2",
+      "h": 25,
+      "dip": 45,
+      "strike": 0
+    },
+    {
+      "name": "D45_45",
+      "model": "S2",
+      "h": 25,
+      "dip": 45,
+      "strike": 45
+    },
+    {
+      "name": "W4",
+      "model": "S3",
+      "h": 50,
+      "r": 4
+    },
+    {
+      "name": "W25",
+      "model": "S3",
+      "h": 50,
+      "r": 25
+    },
+    {
+      "name": "W100",
+      "model": "S3",
+      "h": 50,
+      "r": 100
+    },
+    {
+      "name": "F25",
+      "model": "S4",
+      "h": 50,
+      "throw": 25
+    },
+    {
+      "name": "F50",
+      "model": "S4",
+      "h": 50,
+      "throw": 50
+    },
+    {
+      "name": "F55",
+      "model": "S4",
+      "h": 50,
+      "throw": 55
+    },
+    {
+      "name": "F100",
+      "model": "S4",
+      "h": 50,
+      "throw": 100
+    },
+    {
+      "name": "J25_4",
+      "model": "S4",
+      "h": 50,
+      "throw": 25,
+      "r": 4
+    },
+    {
+      "name": "J25_25",
+      "model": "S4",
+      "h": 50,
+      "throw": 25,
+      "r": 25
+    },
+    {
+      "name": "J75_4",
+      "model": "S4",
+      "h": 50,
+      "throw": 75,
+      "r": 4
+    },
+    {
+      "name": "J75_25",
+      "model": "S4",
+      "h": 50,
+      "throw": 75,
+      "r": 25
+    }
+  ]
+}
